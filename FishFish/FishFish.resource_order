@@ -1,0 +1,27 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Fuentes","order":1,"path":"folders/Fuentes.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"Game","order":4,"path":"objects/Game/Game.yy",},
+    {"name":"Inicio","order":5,"path":"objects/Inicio/Inicio.yy",},
+    {"name":"Obstacle","order":3,"path":"objects/Obstacle/Obstacle.yy",},
+    {"name":"OtherFish","order":1,"path":"objects/OtherFish/OtherFish.yy",},
+    {"name":"Proyectile","order":2,"path":"objects/Proyectile/Proyectile.yy",},
+    {"name":"Room0","order":3,"path":"rooms/Room0/Room0.yy",},
+    {"name":"Room2","order":1,"path":"rooms/Room2/Room2.yy",},
+    {"name":"Room3","order":2,"path":"rooms/Room3/Room3.yy",},
+    {"name":"Sonido_Ambiente","order":3,"path":"sounds/Sonido_Ambiente/Sonido_Ambiente.yy",},
+    {"name":"Sonido_levelUp","order":1,"path":"sounds/Sonido_levelUp/Sonido_levelUp.yy",},
+    {"name":"Sonido_Muerte","order":4,"path":"sounds/Sonido_Muerte/Sonido_Muerte.yy",},
+    {"name":"Sonido_Win","order":2,"path":"sounds/Sonido_Win/Sonido_Win.yy",},
+    {"name":"big_fish","order":4,"path":"sprites/big_fish/big_fish.yy",},
+    {"name":"burbuja","order":3,"path":"sprites/burbuja/burbuja.yy",},
+    {"name":"fish","order":1,"path":"sprites/fish/fish.yy",},
+    {"name":"Ganar","order":6,"path":"sprites/Ganar/Ganar.yy",},
+    {"name":"Lata","order":2,"path":"sprites/Lata/Lata.yy",},
+    {"name":"little_fish","order":5,"path":"sprites/little_fish/little_fish.yy",},
+    {"name":"Sprite7","order":7,"path":"sprites/Sprite7/Sprite7.yy",},
+    {"name":"Sprite8","order":8,"path":"sprites/Sprite8/Sprite8.yy",},
+  ],
+}
